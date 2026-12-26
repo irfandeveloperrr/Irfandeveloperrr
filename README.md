@@ -1,73 +1,46 @@
-Hi, I'm Mohammad Irfan 👋
+# Hi, I'm Mohammad Irfan 👋
 
-Python Developer | Full-Stack Web Development | AI Data Contributor
+**Aspiring Software Developer | Python | Full Stack | Flutter**
 
-I'm a developer from Hyderabad, India, interested in building practical software solutions and working with AI technologies.
+I'm based in Hyderabad, India, and pursuing a B.Sc. degree at Osmania University. I completed Full Stack Development training at **Maqsusi Edutech (December 2026)**.
 
-I enjoy turning real-world problems into useful applications using Python, Flask and web technologies.
+I enjoy building practical software that solves real workflow problems, from backend services to desktop and mobile applications.
 
-🛠️ Technical Skills
+## Technical Skills
 
-- Programming: Python, JavaScript, SQL
-- Backend: Flask
-- Frontend: HTML, CSS, JavaScript
-- Database: PostgreSQL, SQLite
-- Tools: Git, GitHub, VS Code
-- Deployment: Render, Vercel, Neon
+- **Programming:** Python, C, C++, Java, Dart
+- **Backend:** Flask, Django, REST APIs
+- **Frontend & Mobile:** HTML, CSS, Flutter
+- **Databases:** SQL, SQLite, Drift
+- **Tools:** Git, GitHub, Visual Studio Code
 
-🚀 Projects
+## Featured Project
 
-MeeSeva Mini Desk
+### Dawakhana Pharmacy — Pharmacy Management & Billing
 
-A web-based customer and payment management application.
+An independent, offline-first pharmacy management and billing application built with Flutter, Dart, SQLite and Drift.
 
-- Python and Flask
-- PostgreSQL database
-- Customer management
-- Payment tracking
-- Online deployment
+- Medicine inventory and batch/expiry tracking
+- Purchase and supplier workflows
+- Point-of-sale sales and billing
+- Customer records and operational reports
+- Local-first data storage
 
-Python Programming Projects
+The production source code is maintained in a **private repository**. The public project overview is available here:
 
-Building practical Python applications to strengthen programming fundamentals, problem-solving and debugging.
+[Read the Dawakhana project case study](https://github.com/irfandeveloperrr/Irfandeveloperrr/blob/main/projects/dawakhana/README.md)
 
-🌍 Languages
+## Education & Certification
 
-- Urdu — Native
-- Hindi — Fluent
-- English — Conversational
-- Telugu — Additional language
+- **B.Sc. — Pursuing**, Osmania University
+- **Full Stack Development Certificate**, Maqsusi Edutech — December 2026
 
-🎯 Current Interests
+## Languages
 
-- Python development
-- AI data annotation and evaluation
-- Multilingual AI projects
-- Software testing and QA
-- Web application development
+Urdu, Hindi, English and Telugu.
 
-📫 Contact
+## Contact
 
-Email: irfandeveloperrr@gmail.com
-
-Portfolio: https://irfan-developer.vercel.app/
-
-GitHub: https://github.com/irfandeveloperrr
-
----
-
-Learning, building and improving every day.
-<!--
-**irfandeveloperrr/Irfandeveloperrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Email:** sajirfan9@gmail.com
+- **Portfolio:** https://irfan-developer.vercel.app/
+- **GitHub:** https://github.com/irfandeveloperrr
